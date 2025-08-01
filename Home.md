@@ -1,5 +1,5 @@
 𝑺𝑯𝑬𝑹𝑰𝑵...  "ℭ𝔬𝔡𝔢 𝔱𝔬 𝔇𝔢𝔠𝔬𝔡𝔢 𝔱𝔥𝔢 𝔘𝔫𝔦𝔳𝔢𝔯𝔰𝔢"
-<img width="1440" height="1440" alt="Logo png" src="https://github.com/user-attachments/assets/b5799062-bf7b-47f8-87cf-a6e62ed4a5d0" />
+<img width="250" height="600" alt="Logo png" src="https://github.com/user-attachments/assets/b5799062-bf7b-47f8-87cf-a6e62ed4a5d0" />
 
 https://github.com/user-attachments/assets/7d72aabc-7b27-4f95-a96c-10e6ed1c61f3
 ![1000131035](https://github.com/user-attachments/assets/11db715e-09a5-40bd-96de-bd9c8b571396)
